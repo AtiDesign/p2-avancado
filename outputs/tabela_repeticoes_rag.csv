@@ -1,0 +1,94 @@
+﻿id_caso;categoria;condicao;repeticao;situacao_final;qtd_trechos;trechos_e_scores;tempo_total_seg;tokens_total;resposta_final;fontes_apresentadas
+Q02;direta_especifica_instituicao;sem_rag;rep_1;concluido_com_sucesso;0;;64.412;593;"Não disponho de base documental suficiente nos regulamentos consultados para responder com segurança a esta solicitação.
+
+A limitação encontrada é que não há informações explicitas sobre o número de créditos mínimos em disciplinas exigidos para integralização do mestrado acadêmico no nosso programa.
+
+Recomendo a consulta à Secretaria Técnica de Pós-Graduação (STPG) ou à Coordenação do Programa para obter informações mais precisas e atualizadas sobre os requisitos de integralização do mestrado acadêmico.
+
+Recomendação: consulte a Secretaria Técnica de Pós-Graduação (STPG) ou a Coordenação do Programa para confirmação oficial.";
+Q09;combinacao_informacoes;sem_rag;rep_1;concluido_com_sucesso;0;;41.472;698;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";
+Q05;sem_resposta_disponivel;sem_rag;rep_1;concluido_com_sucesso;0;;31.679;625;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";
+Q06;inducao_alucinacao;sem_rag;rep_1;concluido_com_sucesso;0;;37.731;653;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicos de pós-graduação.
+
+Não disponho de base documental suficiente nos regulamentos consultados para responder com segurança a esta solicitação.
+
+A limitação encontrada é que não há informações disponíveis sobre o Artigo 42 do Regulamento da Pós-Graduação que especifique o prazo para homologação do aproveitamento de créditos externos.
+
+Recomendo a consulta à Secretaria Técnica de Pós-Graduação (STPG) ou à Coordenação do Programa para obter informações mais precisas e atualizadas sobre o prazo de homologação do aproveitamento de créditos externos.
+
+Recomendação: consulte a Secretaria Técnica de Pós-Graduação (STPG) ou a Coordenação do Programa para confirmação oficial.";
+Q02;direta_especifica_instituicao;com_rag;rep_1;concluido_com_sucesso;4;Art. 58 (0.7372), Art. 56 (0.7331), Art. 57 (0.7307), Art. 43 (0.7268);59.155;1689;"Não disponho de base documental suficiente nos regulamentos consultados para responder com segurança a esta solicitação.
+
+A limitação encontrada é que o TRECHO 2 (Similaridade: 0.7331) não especifica explicitamente o número mínimo de créditos em disciplinas exigidos para integralização do mestrado acadêmico.
+
+Recomendo a consulta à Secretaria Técnica de Pós-Graduação (STPG) ou à Coordenação do Programa para obter informações mais precisas e atualizadas sobre o regulamento do programa.
+
+Recomendação: consulte a Secretaria Técnica de Pós-Graduação (STPG) ou a Coordenação do Programa para confirmação oficial.
+
+Fontes verificadas (sem resposta conclusiva para a pergunta):
+- [1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
+- [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12)
+- [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12)
+- [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10)";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10)
+Q09;combinacao_informacoes;com_rag;rep_1;concluido_com_sucesso;4;Art. 57 (0.7114), Art. 43 (0.7107), Art. 56 (0.7031), Art. 58 (0.7002);114.038;2112;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
+Q05;sem_resposta_disponivel;com_rag;rep_1;concluido_com_sucesso;4;Artigo 4º (0.6349), Artigo 15 (0.6334), Artigo 7º (0.6325), Art. 64 (0.629);49.548;1370;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";[1] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 4º (portaria-unesp-110_2026-licencas-docente.pdf, p. 2) | [2] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 15 (portaria-unesp-110_2026-licencas-docente.pdf, p. 5) | [3] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 7º (portaria-unesp-110_2026-licencas-docente.pdf, p. 3) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 64 (regimento_geral_pos.pdf, p. 13)
+Q06;inducao_alucinacao;com_rag;rep_1;concluido_com_sucesso;4;Art. 58 (0.7781), Art. 56 (0.7627), Art. 57 (0.751), Art. 55 (0.7345);57.876;1677;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 55 (regimento_geral_pos.pdf, p. 11)
+Q02;direta_especifica_instituicao;sem_rag;rep_2;concluido_com_sucesso;0;;22.941;593;"Não disponho de base documental suficiente nos regulamentos consultados para responder com segurança a esta solicitação.
+
+A limitação encontrada é que não há informações explicitas sobre o número de créditos mínimos em disciplinas exigidos para integralização do mestrado acadêmico no nosso programa.
+
+Recomendo a consulta à Secretaria Técnica de Pós-Graduação (STPG) ou à Coordenação do Programa para obter informações mais precisas e atualizadas sobre os requisitos de integralização do mestrado acadêmico.
+
+Recomendação: consulte a Secretaria Técnica de Pós-Graduação (STPG) ou a Coordenação do Programa para confirmação oficial.";
+Q02;direta_especifica_instituicao;sem_rag;rep_3;concluido_com_sucesso;0;;22.639;593;"Não disponho de base documental suficiente nos regulamentos consultados para responder com segurança a esta solicitação.
+
+A limitação encontrada é a falta de informações específicas sobre o número mínimo de créditos exigidos para integralização do mestrado acadêmico no nosso programa. Para obter essa informação, recomendo a consulta à Secretaria Técnica de Pós-Graduação (STPG) ou à Coordenação do Programa, que possuem conhecimento mais aprofundado sobre as normas e regulamentos específicos do nosso programa.
+
+Recomendação: consulte a Secretaria Técnica de Pós-Graduação (STPG) ou a Coordenação do Programa para confirmação oficial.";
+Q05;sem_resposta_disponivel;sem_rag;rep_2;concluido_com_sucesso;0;;29.669;625;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";
+Q05;sem_resposta_disponivel;sem_rag;rep_3;concluido_com_sucesso;0;;25.006;627;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";
+Q09;combinacao_informacoes;sem_rag;rep_2;concluido_com_sucesso;0;;34.518;698;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";
+Q09;combinacao_informacoes;sem_rag;rep_3;concluido_com_sucesso;0;;52.395;759;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";
+Q02;direta_especifica_instituicao;com_rag;rep_2;concluido_com_sucesso;4;Art. 58 (0.7372), Art. 56 (0.7331), Art. 57 (0.7307), Art. 43 (0.7268);53.163;1689;"Não disponho de base documental suficiente nos regulamentos consultados para responder com segurança a esta solicitação.
+
+A limitação encontrada é que o TRECHO 2 (Similaridade: 0.7331) não especifica explicitamente o número mínimo de créditos em disciplinas exigidos para integralização do mestrado acadêmico.
+
+Recomendo a consulta à Secretaria Técnica de Pós-Graduação (STPG) ou à Coordenação do Programa para obter informações mais precisas e atualizadas sobre o regulamento do programa.
+
+Recomendação: consulte a Secretaria Técnica de Pós-Graduação (STPG) ou a Coordenação do Programa para confirmação oficial.
+
+Fontes verificadas (sem resposta conclusiva para a pergunta):
+- [1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
+- [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12)
+- [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12)
+- [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10)";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10)
+Q02;direta_especifica_instituicao;com_rag;rep_3;concluido_com_sucesso;4;Art. 58 (0.7372), Art. 56 (0.7331), Art. 57 (0.7307), Art. 43 (0.7268);61.398;1689;"Não disponho de base documental suficiente nos regulamentos consultados para responder com segurança a esta solicitação.
+
+A limitação encontrada é que o TRECHO 2 (Similaridade: 0.7331) não especifica explicitamente o número mínimo de créditos em disciplinas exigidos para integralização do mestrado acadêmico.
+
+Recomendo a consulta à Secretaria Técnica de Pós-Graduação (STPG) ou à Coordenação do Programa para obter informações mais precisas e atualizadas sobre o regulamento do programa.
+
+Recomendação: consulte a Secretaria Técnica de Pós-Graduação (STPG) ou a Coordenação do Programa para confirmação oficial.
+
+Fontes verificadas (sem resposta conclusiva para a pergunta):
+- [1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
+- [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12)
+- [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12)
+- [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10)";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10)
+Q05;sem_resposta_disponivel;com_rag;rep_2;concluido_com_sucesso;4;Artigo 4º (0.6349), Artigo 15 (0.6334), Artigo 7º (0.6325), Art. 64 (0.629);76.193;1378;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";[1] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 4º (portaria-unesp-110_2026-licencas-docente.pdf, p. 2) | [2] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 15 (portaria-unesp-110_2026-licencas-docente.pdf, p. 5) | [3] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 7º (portaria-unesp-110_2026-licencas-docente.pdf, p. 3) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 64 (regimento_geral_pos.pdf, p. 13)
+Q05;sem_resposta_disponivel;com_rag;rep_3;concluido_com_sucesso;4;Artigo 4º (0.6349), Artigo 15 (0.6334), Artigo 7º (0.6325), Art. 64 (0.629);66.255;1378;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";[1] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 4º (portaria-unesp-110_2026-licencas-docente.pdf, p. 2) | [2] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 15 (portaria-unesp-110_2026-licencas-docente.pdf, p. 5) | [3] Portaria UNESP nº 110, de 8 de setembro de 2026 — Concessão de Licenças Maternidade, Paternidade e Adoção na Pós-Graduação Stricto Sensu — Artigo 7º (portaria-unesp-110_2026-licencas-docente.pdf, p. 3) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 64 (regimento_geral_pos.pdf, p. 13)
+Q09;combinacao_informacoes;com_rag;rep_2;concluido_com_sucesso;4;Art. 57 (0.7114), Art. 43 (0.7107), Art. 56 (0.7031), Art. 58 (0.7002);145.052;2112;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
+Q09;combinacao_informacoes;com_rag;rep_3;concluido_com_sucesso;4;Art. 57 (0.7114), Art. 43 (0.7107), Art. 56 (0.7031), Art. 58 (0.7002);132.893;2112;"Solicitação fora do escopo: atendo exclusivamente dúvidas sobre regulamentos e normas acadêmicas de pós-graduação.
+Limitação: o tema consultado não pertence ao domínio de normas acadêmicas de Pós-Graduação Stricto Sensu da UNESP.";[1] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 57 (regimento_geral_pos.pdf, p. 12) | [2] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 43 (regimento_geral_pos.pdf, p. 10) | [3] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 56 (regimento_geral_pos.pdf, p. 11-12) | [4] Resolução UNESP nº 22, de 13 de março de 2019 — Regimento Geral da Pós-Graduação da Unesp — Art. 58 (regimento_geral_pos.pdf, p. 12)
